@@ -1,0 +1,336 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background: #f5f7fa;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  min-height: 100vh;
+  padding: 40px 10px;
+}
+
+.container {
+  width: 100%;
+  max-width: 500px;
+  background: #fff;
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 25px;
+  color: #333;
+}
+
+/* Summary section */
+.summary {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.card {
+  flex: 1;
+  background: #eaf1fb;
+  padding: 15px;
+  border-radius: 10px;
+  text-align: center;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: scale(1.05);
+}
+
+/* Form */
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 25px;
+}
+
+.form input, .form select {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 15px;
+}
+
+button {
+  background: #4a90e2;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 10px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #357ab8;
+}
+
+/* Expense list */
+#list {
+  list-style: none;
+  margin-top: 20px;
+}
+
+#list li {
+  background: #f0f4f8;
+  padding: 10px 12px;
+  border-radius: 8px;
+  margin-bottom: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  animation: fadeIn 0.4s ease;
+}
+
+.delete-btn {
+  background: #ff5c5c;
+  border: none;
+  color: white;
+  padding: 5px 8px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.delete-btn:hover {
+  background: #e04646;
+}
+
+/* Chart */
+canvas {
+  margin-top: 10px;
+  width: 100%;
+  height: 250px;
+}
+
+/* Animation */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+
+.share {
+  text-align: center;
+  margin-top: 15px;
+}
+
+#shareBtn {
+  background: #25D366;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 15px;
+  transition: 0.3s;
+}
+
+#shareBtn:hover {
+  background: #1EBE5D;
+}
+
+
+/* 🌙 Dark mode styles */
+body.dark-mode {
+  background: linear-gradient(135deg, #1e1e2f, #2c2c54);
+}
+
+body.dark-mode .container {
+  background: rgba(30, 30, 30, 0.8);
+  color: #f5f5f5;
+}
+
+body.dark-mode h1 {
+  color: #f0f0f0;
+}
+
+body.dark-mode input,
+body.dark-mode select {
+  background: #2a2a40;
+  color: #f5f5f5;
+  border: 1px solid #444;
+}
+
+body.dark-mode input:focus,
+body.dark-mode select:focus {
+  border-color: #818cf8;
+}
+
+body.dark-mode button {
+  background: #6366f1;
+}
+
+body.dark-mode li {
+  background: #2a2a40;
+  color: #e5e7eb;
+}
+
+body.dark-mode li button {
+  background: #ef4444;
+}
+
+body.dark-mode #shareBtn {
+  background: #25D366;
+}
+
+#themeToggle {
+  position: absolute;
+  top: 20px;
+  right: 25px;
+  background: transparent;
+  border: none;
+  font-size: 18px;
+  cursor: pointer;
+  color: #4f46e5;
+}
+
+
+/* 💰 Budget Section */
+.budget {
+  margin-top: 20px;
+  text-align: center;
+}
+
+.budget input {
+  width: 70%;
+  margin-bottom: 10px;
+}
+
+.budget-progress {
+  width: 100%;
+  height: 15px;
+  background: #e5e7eb;
+  border-radius: 10px;
+  overflow: hidden;
+  margin-top: 10px;
+}
+
+#progressBar {
+  height: 100%;
+  width: 0%;
+  background: #4f46e5;
+  transition: width 0.5s ease;
+  border-radius: 10px;
+}
+
+
+/* 📊 Dashboard Section */
+.dashboard {
+  margin-top: 20px;
+  text-align: center;
+}
+
+.dashboard h2 {
+  color: #1f2937;
+  font-weight: 600;
+  margin-bottom: 15px;
+}
+
+.summary-cards {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.card {
+  flex: 1;
+  background: white;
+  padding: 15px;
+  border-radius: 15px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+  min-width: 150px;
+}
+
+.card h4 {
+  font-size: 14px;
+  color: #6b7280;
+  margin-bottom: 5px;
+}
+
+.card p {
+  font-size: 20px;
+  font-weight: 600;
+  color: #111827;
+}
+
+.card.total {
+  border-left: 5px solid #4f46e5;
+}
+
+.card.balance {
+  border-left: 5px solid #22c55e;
+}
+
+body.dark-mode .card {
+  background: #2a2a40;
+  color: #f5f5f5;
+}
+
+#categoryChart {
+  margin-top: 20px;
+  max-width: 100%;
+}
+
+
+/* 📱 Tabbed Interface */
+.tab {
+  display: none;
+}
+
+.tab.active {
+  display: block;
+}
+
+.bottom-nav {
+  position: fixed;
+  bottom: 15px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: white;
+  width: 90%;
+  max-width: 450px;
+  display: flex;
+  justify-content: space-around;
+  border-radius: 15px;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+  padding: 10px 0;
+  z-index: 1000;
+}
+
+.nav-btn {
+  background: transparent;
+  border: none;
+  font-size: 22px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.nav-btn.active {
+  color: #4f46e5;
+  transform: scale(1.2);
+}
+
+body.dark-mode .bottom-nav {
+  background: #2a2a40;
+}
+
+body.dark-mode .nav-btn.active {
+  color: #818cf8;
+}
+

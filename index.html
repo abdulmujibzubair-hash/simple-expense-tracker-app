@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Modern Expense Tracker</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+  <div class="container">
+    <h1>💸 Expense Tracker Dashboard</h1>
+    <button id="themeToggle">🌙 Dark Mode</button>
+
+    <!-- Summary Cards -->
+    <div class="summary">
+      <div class="card">
+        <h3>Total Spent</h3>
+        <p>₦<span id="total">0</span></p>
+      </div>
+      <div class="card">
+        <h3>Transactions</h3>
+        <p><span id="count">0</span></p>
+      </div>
+    </div>
+
+    <!-- Add Expense -->
+    <div class="form">
+      <input type="text" id="desc" placeholder="Description">
+      <input type="number" id="amount" placeholder="Amount">
+      <select id="category">
+        <option value="Food">Food</option>
+        <option value="Transport">Transport</option>
+        <option value="Bills">Bills</option>
+        <option value="Shopping">Shopping</option>
+        <option value="Other">Other</option>
+      </select>
+      <button id="addBtn">Add Expense</button>
+    </div>
+
+    <!-- 📊 Dashboard Section -->
+<div class="dashboard">
+  <h2>Dashboard Overview</h2>
+
+  <div class="summary-cards">
+    <div class="card total">
+      <h4>Total Spent</h4>
+      <p id="totalSpent">₦0</p>
+    </div>
+
+    <div class="card balance">
+      <h4>Remaining Budget</h4>
+      <p id="remainingBudget">₦0</p>
+    </div>
+  </div>
+
+  <canvas id="categoryChart"></canvas>
+</div>
+
+
+    <!-- Budget Section -->
+<div class="budget">
+  <h3>🎯 Monthly Budget</h3>
+  <input type="number" id="budgetInput" placeholder="Enter your budget (₦)">
+  <button id="setBudgetBtn">Set Budget</button>
+
+  <div class="budget-progress">
+    <div id="progressBar"></div>
+  </div>
+  <p id="budgetInfo">No budget set yet.</p>
+</div>
+
+
+    <!-- Chart Section -->
+    <canvas id="chart"></canvas>
+
+    <!-- Expense List -->
+    <ul id="list"></ul>
+  </div>
+  <!-- WhatsApp Share Button -->
+<div class="share">
+  <button id="shareBtn">📤 Share Summary on WhatsApp</button>
+</div>
+  <script src="js/script.js"></script>
+</body>
+</html>
